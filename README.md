@@ -36,6 +36,7 @@ Whether you're tracking institutional investors through 13F filings, analyzing e
 - [Docoh](https://docoh.com/) - SEC filings with AI-powered analysis and company insights.
 - [Bamsec](https://www.bamsec.com/) - Fast, clean SEC filing viewer.
 - [OpenInsider](http://openinsider.com/) - Real-time insider trading data from SEC Form 4 filings.
+- [EdgarKit](https://edgarkit.com/) - Public list and email alerts for CEO, CFO, and director open-market Form 4 buys, with grants, exercises, sales, and marked 10b5-1 trades filtered out.
 - [Insider Alerts](https://insideralerts.io/) - SEC Form 4 insider buying and selling alerts with watchlists, searchable filings, and Telegram notifications.
 - [TradeInsight.info](https://tradeinsight.info) - Timely notification service for SEC Form 4 filing + Politician Trade Insight.
 - [Congressional Stock Brain](https://congressionalstockbrain.com) - AI-powered tool that scores every U.S. congressional STOCK Act trade disclosure for signal strength. Real-time politician trade data with free tier.
@@ -75,6 +76,7 @@ Whether you're tracking institutional investors through 13F filings, analyzing e
 - [Polygon.io](https://polygon.io/) - Market data API with SEC filings and reference data.
 - [FilingFirehose](https://filingfirehose.com) - Body-text-classified 8-Ks (flags items the filer didn't report — 7.3% of Item 8.01 filings have buried 1.05/5.02/etc.), Schedule 13D/G with 21+ activist filers auto-tagged, S-3/424B5 with ATM offering detection. REST + MCP server + ChatGPT GPT + Python SDK + GitHub Action. Free public tier covers past 72h, no API key. Paid tier from \$29/mo.
 - [EDGAR Events](https://edgarevents.com) - Commercial REST API and webhooks delivering SEC filings as structured JSON: 8-K material items (including Item 1.05 cybersecurity), Schedule 13D/G activist and passive stakes, and merger forms (425, DEFM14A). Self-serve signup, OpenAPI docs, paid tier from $29/mo.
+- [EdgarKit](https://edgarkit.com/docs) - Form 4 JSON API with a keyless public feed of recent CEO, CFO, and director open-market buys. The Free plan is 1,000 calls/month; email alerts and webhooks are on paid plans.
 
 ## Datasets
 
