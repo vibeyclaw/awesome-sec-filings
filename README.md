@@ -78,6 +78,7 @@ Whether you're tracking institutional investors through 13F filings, analyzing e
 
 ## Datasets
 
+- [Chief Index Open CEO Panel](https://github.com/amosWeiskopf/chiefindex-open-panel) - CC BY 4.0 dataset of 37,784 deduplicated CEO tenures across 45,722 SEC-registered active and historical issuers (2003 to 2026), linked to primary Form 8-K, DEF 14A, and 10-K filings with CIK and LEI crosswalks ([portal](https://chiefindex.com/research)).
 - [bigtech-ai-stakes](https://github.com/YichengYang-Ethan/bigtech-ai-stakes) - Public-company equity stakes in Anthropic and OpenAI tracked from primary 10-K / 10-Q / 8-K filings, court records, and press releases. Each row tagged with a confidence flag (V / P / S).
 - [SEC EDGAR Full Index](https://www.sec.gov/Archives/edgar/full-index/) - Complete EDGAR filing index, updated quarterly.
 - [SEC Financial Statement Datasets](https://www.sec.gov/dera/data/financial-statement-data-sets) - Structured financial statement data extracted from XBRL filings.
