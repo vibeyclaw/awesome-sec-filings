@@ -28,6 +28,7 @@ Whether you're tracking institutional investors through 13F filings, analyzing e
 - [SEC EDGAR](https://www.sec.gov/edgar/searchedgar/companysearch) - The official SEC filing system. Free access to all public filings.
 - [SEC Filing Fee Calculator](https://sec-filing-fee-calculator.vercel.app/) - Open-source browser-only calculator for SEC filing fees using the current SEC fee rate, with memo and CSV copy outputs.
 - [Schedule 13D / 13G Deadline Calculator](https://sec-13d-13g-deadline-calculator.vercel.app/) - Open-source browser-only worksheet for common beneficial ownership reporting deadline scenarios, with memo and CSV copy outputs.
+- [Schedule 13D and 13G Due Date Calculator](https://www.9owls.com/check/ownership-filing-agent/) - Free browser calculator for a first Schedule 13D or 13G. Lists each counted day and shows both dates when EDGAR closes for an extra day.
 - [Form D Deadline Calculator](https://form-d-deadline-calculator.vercel.app/) - Open-source browser-only worksheet for Regulation D first-sale deadline planning, with memo and CSV copy outputs.
 - [Section 16 / Form 4 Deadline Calculator](https://section-16-deadline-calculator.vercel.app/) - Open-source browser-only worksheet for Forms 3, 4, and 5 ownership-reporting deadline planning, with Form 4 two-business-day notes plus memo, CSV, and ICS outputs.
 - [EDGAR Full-Text Search](https://efts.sec.gov/LATEST/search-index?q=%22machine+learning%22) - Full-text search across all EDGAR filings.
