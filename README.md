@@ -39,6 +39,7 @@ Whether you're tracking institutional investors through 13F filings, analyzing e
 - [Insider Alerts](https://insideralerts.io/) - SEC Form 4 insider buying and selling alerts with watchlists, searchable filings, and Telegram notifications.
 - [TradeInsight.info](https://tradeinsight.info) - Timely notification service for SEC Form 4 filing + Politician Trade Insight.
 - [Congressional Stock Brain](https://congressionalstockbrain.com) - AI-powered tool that scores every U.S. congressional STOCK Act trade disclosure for signal strength. Real-time politician trade data with free tier.
+- [MarketSince](https://marketsince.com/company/) - Free SEC EDGAR financials (6,216 US companies, 2009–present) with point-in-time SEC Form 13F/N-PORT stock prices, market cap, P/E, P/S, P/FCF & 5Y/10Y historical averages, zero look-ahead bias, plus a free read-only MCP server.
 
 ## Libraries & Tools
 
